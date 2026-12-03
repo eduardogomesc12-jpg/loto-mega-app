@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "gerado_em": "2026-12-02T16:49:05.755Z",
+  "gerado_em": "2026-12-03T20:59:58.318Z",
   "fonte_dados": "Feed histórico público com conferência do último concurso e preenchimento incremental via endpoint público do Portal Loterias CAIXA.",
   "status_ia": "gerado_localmente",
   "modelo": "ECG Laboratório Estatístico Local v3",
